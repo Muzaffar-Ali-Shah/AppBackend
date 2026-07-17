@@ -3,6 +3,15 @@ import connectDB from './db/dbconnect.js'
 
 
 connectDB()
+.then(()=>{
+   app.listen(process.env.PORT || 7000,()=>{
+      console.log`app listining on ${process.env.PORT}`
+   })
+})
+.catch((err)=>{
+   console.log("Mongo DB connection Error",err)
+   throw err
+})
 
 
 
