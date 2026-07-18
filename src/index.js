@@ -1,5 +1,6 @@
-
+import express from 'express'
 import connectDB from './db/dbconnect.js'
+import { app } from './app.js'
 
 
 connectDB()

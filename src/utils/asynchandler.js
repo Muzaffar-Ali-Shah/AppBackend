@@ -1,6 +1,8 @@
 const asynchandler = (requestHandler) => (req, res, next) =>{
-  Promise.resolve(requestHandler(req, res, next)).catch((err => next(err))) // next is liye hay k agay kisi ko pass karana ho k lo bhai tum kam karlo
+ return Promise.resolve(requestHandler(req, res, next)).catch((err => next(err))) // next is liye hay k agay kisi ko pass karana ho k lo bhai tum kam karlo
 }
+
+export {asynchandler}
 
 
 
